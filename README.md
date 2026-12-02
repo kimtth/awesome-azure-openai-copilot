@@ -30,12 +30,14 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Agent 365 SDK Samples and Prompts](https://github.com/microsoft/Agent365-Samples) - Sample scenarios for Microsoft Agent 365.
 - [Agent 365 Skills](https://github.com/microsoft/agent365-skills) - Coding skills for Agent 365, Work IQ, and OpenTelemetry.
 - [Agent 365: The Identity-First Control Plane](https://techcommunity.microsoft.com/blog/agent-365-blog/agent365-the-identity-first-control-plane-for-scalable-ai-agents/4519921) - Identity-first control plane for governing enterprise AI agents.
+- [Claude in Microsoft 365 Copilot and the EU Data Boundary](https://standardcompute.com/claude-microsoft-365-copilot-eu-data-boundary) - Explains that Claude models are outside the EU Data Boundary and disabled by default for EU, EFTA, and UK tenants, and summarizes Microsoft's plans for processing in the EU and EFTA.
 - [Combine Copilot Agents with Office Add-ins](https://devblogs.microsoft.com/microsoft365dev/office-addins-at-build-2025/) - Enhance Copilot with Office add-in actions for natural language interaction with Office documents.
 - [Community-Contributed Samples for Microsoft 365 Copilot](https://github.com/pnp/copilot-pro-dev-samples) - Samples for extending Microsoft 365 Copilot features.
 - [Copilot Pages](https://techcommunity.microsoft.com/en-us/microsoft-365-copilot/announcing-copilot-pages-for-multiplayer-collaboration/ba-p/4242701) - Persistent collaborative canvas in Copilot chat.
 - [Copilot Prompts](https://github.com/pnp/copilot-prompts) - Prompt examples for Microsoft Copilot.
 - [Cowork Investment Assessment](https://github.com/microsoft/cowork-investment-assessment) - Estimates Microsoft 365 Copilot Cowork value from Work IQ signals. [Guide](https://techcommunity.microsoft.com/blog/partnernews/sizing-copilot-credits-for-cowork-let-your-users-use-cowork-investment-advisor-a/4538329).
 - [Deploying Agentic Services to Microsoft 365 Copilot](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/deploying-existing-agentic-services-to-microsoft-365-copilot-via-gateway-and-obo/4504265) - Gateway and OBO pattern for existing agentic services.
+- [Hermes Enterprise in Microsoft Teams](https://nousresearch.com/hermes-enterprise-in-microsoft-teams) - Brings managed agents to Teams and lets colleagues share reviewed skills through Collective Wisdom.
 - [Introducing Copilot Actions, new agents, Copilot Control System](https://www.microsoft.com/en-us/microsoft-365/blog/2024/11/19/introducing-copilot-actions-new-agents-and-tools-to-empower-it-teams/) - New agent capabilities and management tools for IT teams.
 - [Introducing Multi-Model Intelligence in Researcher](https://techcommunity.microsoft.com/blog/microsoft365copilotblog/introducing-multi-model-intelligence-in-researcher/4506011) - Researcher adds Critique and Council workflows that combine generation, review, and model comparison for higher-quality deep research.
 - [MCP Apps in Copilot Chat](https://devblogs.microsoft.com/microsoft365dev/mcp-apps-now-available-in-copilot-chat/) - Renders interactive MCP Apps and OpenAI Apps SDK widgets in Microsoft 365 Copilot.
@@ -102,6 +104,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Azure AI Foundry](https://ai.azure.com/) - Portal for building, evaluating, and managing AI applications and agents.
 - [Azure AI Foundry SDK](https://aka.ms/aifoundrysdk/reference) - Unified SDK with pre-built app templates.
 - [Azure AI Foundry vs Azure OpenAI: Decision](https://az365.ai/blog/azure-ai-foundry-vs-azure-openai-2026-decision/) - Practitioner decision guide for choosing between Azure AI Foundry and Azure OpenAI.
+- [Azure AI Gateway](https://techcommunity.microsoft.com/blog/integrationsonazureblog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644) - Announces a standalone managed service for governing access to models and MCP tools.
 - [Azure App Service Managed Instance](https://learn.microsoft.com/en-us/azure/app-service/overview#managed-instance-on-app-service) - PaaS option for compatible Windows applications that need COM, registry, MSI, drive mapping, managed identity, or virtual-network integration.
 - [Azure Communication Services WebChat Adapter](https://github.com/microsoft/botframework-webchat-adapter-azure-communication-chat) - Bot Framework WebChat adapter for Azure Communication Services Chat.
 - [Azure Container Apps Sandboxes](https://techcommunity.microsoft.com/blog/appsonazureblog/azure-container-apps-sandboxes-now-generally-available/4559125) - Hardware-isolated microVMs with egress control, snapshots, and telemetry for running agent code.
@@ -114,8 +117,8 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Choose an Azure Compute Service](https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/compute-decision-tree) - Decision tree for matching application requirements, migration strategy, operations, networking, scaling, and specialized workloads to Azure compute services.
 - [Claude Code + MS Foundry](https://devblogs.microsoft.com/all-things-azure/claude-code-microsoft-foundry-enterprise-ai-coding-agent-setup/) - Claude Code + Microsoft Foundry enterprise setup on Azure.
 - [Copilot in Azure Quantum](https://learn.microsoft.com/en-us/azure/quantum/get-started-azure-quantum) - Quantum workload guidance with Copilot integration.
+- [Foundry Local](https://learn.microsoft.com/en-us/azure/foundry-local/what-is-foundry-local) - Runs AI models on-device with native SDKs, a model catalog, and automatic hardware acceleration.
 - [Foundry Playground Behind Private Networking](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/it-wasnt-the-private-endpoint-why-the-foundry-playground-breaks-behind-private-n/4552771) - Explains browser Local Network Access failures affecting the Foundry playground behind private networking.
-- [Foundry-Local](https://github.com/microsoft/Foundry-Local) - Local-first dev setup for Microsoft Foundry projects.
 - [Introducing Skills in Azure API Center](https://techcommunity.microsoft.com/blog/integrationsonazureblog/introducing-skills-in-azure-api-center/4506014) - Govern reusable AI skills alongside APIs and MCP servers.
 - [Microsoft Copilot for Azure](https://learn.microsoft.com/en-us/azure/copilot) - AI-assisted cloud operations for management and optimization.
 - [Microsoft Foundry Blog](https://devblogs.microsoft.com/foundry/) - Azure AI Foundry rebranded as Microsoft Foundry. Blog with recent updates.
@@ -146,6 +149,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [OpenAI Models](https://platform.openai.com/docs/models) - Catalog of foundation and reasoning models available from OpenAI.
 - [Our first streaming transcription model](https://microsoft.ai/news/our-first-streaming-transcription-model/) - Introduces low-latency multilingual transcription and new voice-generation models for conversational applications.
 - [PixelCraft](https://github.com/microsoft/PixelCraft) - High-fidelity visual reasoning on structured images.
+- [Rocket: RL Infrastructure at Microsoft AI](https://microsoft.ai/news/rl-infrastructure-at-microsoft-ai/) - Describes asynchronous reinforcement learning for post-training MAI Base 2 at scale.
 - [Tutel](https://github.com/microsoft/Tutel) - Optimized Mixture-of-Experts (MoE) library with FP8/NVFP4/MXFP4 support.
 - [UniLM (Foundation Models)](https://github.com/microsoft/unilm) - Collection of large-scale pretrained architectures for multimodal and language tasks.
 - [Weights & Biases with Azure](https://aka.ms/WBFineTuningPartnership) - Fine-Tuning with Weights & Biases and Azure OpenAI.
@@ -169,6 +173,8 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Data Formulator](https://github.com/microsoft/data-formulator) - Iterative AI-assisted creation and transformation of data visualizations.
 - [DiskANN](https://github.com/microsoft/DiskANN) - Graph-based indices for scalable and fast approximate nearest neighbor search.
 - [Document-Level Access Control](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) - Document-level access helps restrict content visibility to authorized users, based on predefined access rules.
+- [DocumentDB 1.0 GA](https://documentdb.io/blogs/posts/documentdb-1-0/) - Announces the first generally available release of the MongoDB-compatible database built on PostgreSQL.
+- [DocumentDB Open-Source Announcement](https://opensource.microsoft.com/blog/2025/01/23/documentdb-open-source-announcement/) - Introduces Microsoft's open-source document database built on PostgreSQL.
 - [Fabric IQ Ontology MCP Server](https://learn.microsoft.com/en-us/fabric/iq/ontology/overview) - Connects Fabric IQ ontology data to agents through an MCP server.
 - [Foundry IQ in Microsoft Copilot Studio is now generally available](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-in-microsoft-copilot-studio-is-now-generally-available/4557687) - Connects agents to governed enterprise knowledge with citations and private-network connectivity.
 - [Foundry IQ Knowledge Bases](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/foundry-iq-improve-recall-by-up-to-54-with-knowledge-bases/4524852) - Improves enterprise recall for agents through managed knowledge bases.
@@ -205,9 +211,6 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [AI BAST Agents Library](https://github.com/microsoft/aibast-agents-library) - AI BAST Specialist Team agents library. Rapid Agent Prototype Pattern (RAPP).
 - [AIOpsLab](https://www.microsoft.com/en-us/research/blog/aiopslab-building-ai-agents-for-autonomous-clouds/) - Research-driven AI agents for cloud incident analysis and root cause automation.
 - [Artificial Intelligence Controller Interface (AICI)](https://github.com/microsoft/aici) - Secure sandboxed controllers for structured real-time LLM output control.
-- [AutoGen](https://github.com/microsoft/autogen) - Customizable multi-agent conversation and tool orchestration framework (community AG2 and Microsoft variants).
-- [Azure AI Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/introducing-azure-ai-agent-service/4298357) - Managed agent service in Azure AI Foundry.
-- [Azure AI Foundry Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/announcing-general-availability-of-azure-ai-foundry-agent-service/4414352) - Managed service for creating enterprise-grade, multi-agent systems; offers Prompt, Workflow, and Hosted agent types.
 - [Build Long-Running AI Agents on Azure App Service with Microsoft Agent Framework](https://techcommunity.microsoft.com/blog/appsonazureblog/part-2-build-long-running-ai-agents-on-azure-app-service-with-microsoft-agent-fr/4465825) - Multi-Agent Workflow Travel Planner With WebJob.
 - [Building a Real-Time Multi-Agent UI with AG-UI and Microsoft Agent Framework Workflows](https://devblogs.microsoft.com/agent-framework/ag-ui-multi-agent-workflow-demo/) - MAF Python workflow sample streaming handoffs, interrupts, and human approvals to a React UI via AG-UI.
 - [Deploy MAF agents with Foundry Hosted Agents](https://devblogs.microsoft.com/agent-framework/from-local-to-production-deploy-your-microsoft-agent-framework-agent-with-foundry-hosted-agents/) - Production deployment path for Microsoft Agent Framework agents.
@@ -223,6 +226,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Unified SDK (Semantic Kernel & AutoGen), Graph-based Workflows, DevUI, Built-in connectors, MCP + A2A + OpenAPI.
 - [Microsoft Discovery](https://azure.microsoft.com/en-us/blog/transforming-rd-with-agentic-ai-introducing-microsoft-discovery/) - Graph-based scientific co-reasoning. Specialized discovery agents for conducting research.
 - [Microsoft Discovery Community Repository](https://github.com/microsoft/discovery) - Community repository for Microsoft Discovery resources and collaboration.
+- [Microsoft Foundry Agent Service](https://learn.microsoft.com/en-us/azure/foundry/agents/overview) - Managed service for building, deploying, and monitoring AI agents.
 - [OmniParser](https://github.com/microsoft/OmniParser) - Vision-based GUI parsing for screen-grounded agent control.
 - [Orchard](https://github.com/microsoft/Orchard) - Open-source framework for agentic modeling.
 - [Project-Nighthawk](https://github.com/microsoftgbb/project-nighthawk) - AI-powered deep technical research pipeline for AKS and Azure Red Hat OpenShift.
@@ -232,6 +236,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [RD-Agent](https://github.com/microsoft/RD-Agent) - Open-source R&D automation for structured experimentation workflows.
 - [SAMMO](https://github.com/microsoft/sammo) - Framework for automated prompt optimization through search and evaluation loops.
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - SDK for orchestrating AI services, functions, memory, and planners across languages.
+- [Semantic Workbench](https://github.com/dluc/semanticworkbench) - Prototypes AI assistants, agents, and multi-agent systems in a shared development environment.
 - [TinyTroupe](https://github.com/microsoft/TinyTroupe) - Multi-agent persona simulation for scenario exploration and insight generation.
 - [TypeAgent](https://github.com/microsoft/TypeAgent) - Personal-agent architecture using structured prompting, action schemas, and Structured RAG memory.
 - [TypeChat](https://github.com/microsoft/TypeChat) - Schema-driven natural language interfaces using strongly typed APIs.
@@ -244,6 +249,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 
 - [Agent 365 DevTools CLI](https://github.com/microsoft/Agent365-devTools) - CLI for developing, deploying, and managing Microsoft Agent 365 applications.
 - [Agent Harnesses in VS Code](https://code.visualstudio.com/blogs/2026/05/15/agent-harnesses-github-copilot-vscode) - VS Code blog on agent harnesses for GitHub Copilot.
+- [Agent Host Protocol (AHP)](https://microsoft.github.io/agent-host-protocol/) - Synchronizes shared AI agent session state across multiple client interfaces.
 - [Agent Skills](https://github.com/microsoft/agent-skills) - Collection of 131 skills, MCP configs, and agents for Azure SDK and Azure AI Foundry development.
 - [AI Toolkit for VS Code](https://github.com/microsoft/vscode-ai-toolkit) - VS Code extension integrating local and cloud AI workflows.
 - [APM - Agent Package Manager](https://github.com/microsoft/apm) - Dependency manager for AI agents — declare skills, prompts, and tools in `apm.yml`.
@@ -252,8 +258,8 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Azure Command Companion](https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/azure-command-companion/ba-p/4005044) - Azure CLI Command Generation to translate natural language into the appropriate Azure CLI commands.
 - [Azure Functions OpenAI Extension](https://github.com/Azure/azure-functions-openai-extension) - OpenAI bindings for Azure Functions (C#).
 - [Azure Icons](https://az-icons.com/) - Searchable Azure architecture icon catalog sourced from Azure icon set.
-- [Azure OpenAI API Simulator](https://github.com/microsoft/aoai-api-simulator/) - Simulates model APIs for testing applications without live inference calls.
 - [Azure OpenAI Network Latency Test Script](https://github.com/wloryo/networkchatgpt/blob/dc76f2264ff8c2a83392e6ae9ee2aaa55ca86f0e/openai_network_latencytest_nocsv_pub_v1.1.py) - Python script for measuring Azure OpenAI network latency.
+- [Azure REST API Specifications](https://github.com/Azure/azure-rest-api-specs) - Maintains service definitions used to generate Azure client libraries and reference documentation.
 - [Azure Skills Plugin](https://github.com/microsoft/azure-skills) - Official agent plugin with Azure skills and MCP server configurations.
 - [Chat Customizations Evaluations](https://github.com/microsoft/vscode-chat-customizations-evaluation) - VS Code extension for LLM-powered analysis of prompt, agent, skill, and instruction files.
 - [Copilot Custom Agents for .NET Developers: C# Expert & WinForms Expert](https://devblogs.microsoft.com/dotnet/introducing-custom-agents-for-dotnet-developers-csharp-expert-winforms-expert) - First two experimental custom agents for .NET developers: C# Expert and WinForms Expert.
@@ -272,6 +278,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Intelligent Terminal](https://github.com/microsoft/intelligent-terminal) - AI-enhanced terminal experience from Microsoft.
 - [MCP Gateway](https://github.com/microsoft/mcp-gateway) - Reverse proxy and management layer for MCP servers with Kubernetes lifecycle support.
 - [Microsoft App Icons](https://msicons.com/) - Searchable Microsoft app icon catalog.
+- [Microsoft Graph Metadata](https://github.com/microsoftgraph/msgraph-metadata/) - Publishes API definitions used to generate client libraries.
 - [Microsoft MCP](https://github.com/microsoft/mcp) - Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI data access and tool integration.
 - [Microsoft.Extensions.AI](https://devblogs.microsoft.com/dotnet/introducing-microsoft-extensions-ai-preview/) - Unified C# abstractions for models, embeddings, and middleware.
 - [.NET Agent Skills](https://github.com/dotnet/skills/) - Skill packs and templates for .NET-focused AI coding and agent workflows.
@@ -299,6 +306,8 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [AI-in-One-Dashboard](https://github.com/microsoft/AI-in-One-Dashboard) - Power BI template for comprehensive AI usage analytics.
 - [An Introduction to LLMOps](https://techcommunity.microsoft.com/t5/ai-machine-learning-blog/an-introduction-to-llmops-operationalizing-and-managing-large/ba-p/3910996) - Operationalizing and Managing Large Language Models using Azure ML.
 - [Authentication and Authorization in Generative AI applications with Entra ID and Azure AI Search](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/authentication-and-authorization-in-generative-ai-applications/ba-p/4022277) - Authentication in AI applications with Entra ID and Azure AI Search.
+- [Autonomous Cyber Defense with Azure](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/autonomous-ai-cyberattacks-architecting-cyber-defense-with-azure/4574658) - Proposes human-governed incident response using Microsoft Sentinel, Defender, and Security Copilot.
+- [Azure Agent Grid](https://learn.microsoft.com/en-us/azure/agent-grid/overview) - Adds network-level workload identity, encrypted traffic, and policy enforcement outside agent sandboxes.
 - [Azure AI Content Safety](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/overview) - Managed text and image moderation service, with APIs for harmful-content analysis, groundedness detection, protected material, and custom categories.
 - [Azure AI Evaluation SDK](https://learn.microsoft.com/en-us/azure/ai-studio/how-to/develop/evaluate-sdk) - Evaluation tooling for generative AI quality and safety metrics.
 - [Batching Microsoft Foundry evaluators](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/evaluate-more-spend-less-batching-microsoft-foundry-evaluators-for-efficient-eva/4560841) - Combines evaluation criteria in shared judge calls to reduce token usage and execution time.
@@ -314,6 +323,8 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [MDASH](https://www.microsoft.com/en-us/security/blog/2026/05/12/defense-at-ai-speed-microsofts-new-multi-model-agentic-security-system-tops-leading-industry-benchmark/) - Multi-model agentic security harness for vulnerability discovery and proof.
 - [Microsoft AI / Responsible AI](https://aka.ms/RAIResources) - Responsible AI resources from Microsoft.
 - [Microsoft Entra Agent ID](https://techcommunity.microsoft.com/blog/microsoft-entra-blog/announcing-microsoft-entra-agent-id-secure-and-manage-your-ai-agents/3827392) - Central registration and governance for organizational AI agents.
+- [Microsoft Foundry Rubric Evaluators](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/evaluate-ai-agents-in-microsoft-foundry-with-quality-safety-and-task-level-rubri/4572665) - Converts application requirements and safety policies into criteria for evaluating agent behavior.
+- [OWASP MCP Security Guide for Azure](https://github.com/microsoft/mcp-azure-security-guide) - Maps common protocol risks to Azure controls and deployment checklists.
 - [Presidio](https://github.com/microsoft/presidio) - Context-aware, pluggable PII detection and de-identification for text and images.
 - [Presidio Research](https://github.com/microsoft/presidio-research) - Data science tools for developing and evaluating Presidio PII recognizers.
 - [Prompt Shields](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/concepts/jailbreak-detection) - Azure AI Content Safety protection for direct user-prompt attacks and indirect prompt injection embedded in third-party documents.
@@ -434,7 +445,6 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [AI Feed](https://techcommunity.microsoft.com/t5/artificial-intelligence-and/ct-p/AI) - Azure AI news, events, and discussions.
 - [AI Fluency](https://github.com/microsoft/AIFluency) - Learning resources and challenges for AI fluency.
 - [AI Playbook](https://learn.microsoft.com/en-us/ai/playbook/) - Enterprise AI solutions, capabilities, and code for real-world problems.
-- [Automated Compliance Agents Hackathon](https://github.com/microsoft/azure-trust-agents) - Hands-on hackathon challenges for multi-agent financial compliance workflows.
 - [AX Practitioner Playbook](https://aka.ms/ax-playbook) - Evaluates whether coding agents use technologies correctly and improves the sources they rely on.
 - [Azure AI Foundry & Agents Workshop](https://github.com/microsoft/agentic-ai-lab) - Workshop materials for building agents with Azure AI Foundry.
 - [Azure AI Foundry Blog](https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/bg-p/AIPlatformBlog) - News and updates about Azure AI Foundry and related platform capabilities.
@@ -450,6 +460,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [EdgeAI for Beginners](https://github.com/microsoft/edgeai-for-beginners) - Small Language Models (SLMs) optimized samples for On-device inference.
 - [Forgebook](https://microsoft-foundry.github.io/forgebook/) - Community cookbook of practical Microsoft Foundry notebooks.
 - [How to Develop AI Apps and Agents in Azure – A Visual Guide](https://devblogs.microsoft.com/all-things-azure/how-to-develop-ai-apps-and-agents-in-azure-a-visual-guide/) - A visual map to help you decide which Azure AI service is best for your use case.
+- [Implementing an AI Center of Excellence](https://info.microsoft.com/ww-landing-implementing-a-center-of-excellence-for-generative-ai.html) - Provides strategy and governance guidance for scaling generative AI across an organization.
 - [LinkedIn Learning](https://github.com/LinkedInLearning) - Official exercise-file repositories for LinkedIn Learning courses.
 - [MCP Live Playlist](https://youtube.com/playlist?list=PLJ2a7YWJ3jxk) - Microsoft playlist of live Model Context Protocol sessions.
 - [Microsoft Global Black Belt GitHub](https://github.com/microsoftgbb) - GitHub organization for Azure AI patterns, accelerators, and field engineering samples.
@@ -458,9 +469,11 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Partner Resources: AI & ML Academy](https://microsoft.github.io/PartnerResources/skilling/ai-ml-academy) - Comprehensive learning resources for partners and developers.
 - [Retrieval Augmented Fine Tuning](https://techcommunity.microsoft.com/t5/ai-ai-platform-blog/retrieval-augmented-fine-tuning-use-gpt-4o-to-fine-tune-gpt-4o/ba-p/4248861) - RAFT: Combining the best parts of RAG and fine-tuning (SFT).
 - [Semantic Kernel Cookbook](https://github.com/microsoft/SemanticKernelCookBook) - Example recipes and tutorials for working with Semantic Kernel.
+- [Tech Hub](https://tech.hub.ms/) - Curates Microsoft developer resources and technology news across Azure, AI, and GitHub Copilot.
 
 ## Microsoft Research
 
+- [AgentRx](https://www.microsoft.com/en-us/research/blog/systematic-debugging-for-ai-agents-introducing-the-agentrx-framework/) - Uses constraints and execution traces to identify the first unrecoverable step in agent runs.
 - [Arbor](https://github.com/RUC-NLPIR/Arbor) - Research agent project from RUC-NLPIR.
 - [AsyncThink](https://arxiv.org/abs/2510.26658) - Asynchronous thinking protocol with organizer/worker fork–join actions extending sequential and parallel paradigms.
 - [AutoGen Studio](https://arxiv.org/abs/2408.15247) - A No-Code Developer Tool for Building and Debugging Multi-Agent Systems.
@@ -491,7 +504,6 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Mnesis](https://github.com/microsoft/Mnemis) - A memory framework for LLMs combining similarity search with Global Selection, using a base graph for fast retrieval and a hierarchical graph for top-down semantic traversal.
 - [NL2KQL](https://arxiv.org/abs/2404.02933) - From Natural Language to Kusto Query.
 - [Optimizing Model Selection for Compound AI Systems](https://arxiv.org/abs/2502.14815) - A framework that automatically optimizes model selection for compound AI systems.
-- [PIKE-RAG](https://github.com/microsoft/PIKE-RAG) - Specialized Knowledge & Rationale Augmentation Generation.
 - [PRISM2](https://news.microsoft.com/signal/articles/teaching-ai-to-speak-the-language-of-pathology/) - Microsoft research foundation model for pathology-language understanding.
 - [PromptWizard](https://www.microsoft.com/en-us/research/blog/promptwizard-the-future-of-prompt-optimization-through-feedback-driven-self-evolving-prompts/) - The prompt optimization through feedback-driven self-evolving prompts.
 - [R&D-Agent-Quant](https://arxiv.org/abs/2505.15155) - R&D-Agent for Quantitative Finance, in short RD-Agent(Q), the first data-centric multi-agent framework designed to automate the full-stack research and development of quantitative strategies via coordinated factor-model co-optimization.

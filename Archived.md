@@ -1,10 +1,11 @@
 # Archived Entries
 
-Entries removed from the [main list](README.md) because their GitHub repositories are archived or no longer available, or their services are retired or scheduled for retirement. Statuses are based on the source catalog checked on 2026-11-04.
+Entries removed from the [main list](README.md) because their GitHub repositories are archived or no longer available, or their services are retired or scheduled for retirement. Statuses are based on the source catalog checked on 2026-12-02.
 
 ## AI Platform & Services
 
-- [Assistants API](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/azure-openai-service-announces-assistants-api-new-models-for/ba-p/4049940) - Code Interpreter, Function calling, Knowledge retrieval tool, and Threads. **Retired:** The Azure OpenAI Assistants API was scheduled for retirement on August 26, 2026; migrate to Foundry Agents or the Responses API.
+- [Assistants API](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/azure-openai-service-announces-assistants-api-new-models-for/ba-p/4049940) - Code Interpreter, Function calling, Knowledge retrieval tool, and Threads. **Retired:** The Azure OpenAI Assistants API [was retired on August 26, 2026](https://learn.microsoft.com/en-us/azure/foundry/how-to/navigate-from-classic); migrate to Foundry Agents or the Responses API.
+- [Foundry-Local](https://github.com/microsoft/Foundry-Local) - Local-first dev setup for Microsoft Foundry projects. **Repository unavailable:** The GitHub link returned HTTP 404; the product documentation remains available.
 
 ## IQ, Data & Memory
 
@@ -12,6 +13,9 @@ Entries removed from the [main list](README.md) because their GitHub repositorie
 
 ## Agents & Context Engineering
 
+- [AutoGen](https://github.com/microsoft/autogen) - Customizable multi-agent conversation and tool orchestration framework (community AG2 and Microsoft variants).
+- [Azure AI Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/introducing-azure-ai-agent-service/4298357) - Managed agent service in Azure AI Foundry. **Retiring:** [Foundry Agent Service (classic)](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new) retires on March 31, 2027.
+- [Azure AI Foundry Agent Service](https://techcommunity.microsoft.com/blog/azure-ai-services-blog/announcing-general-availability-of-azure-ai-foundry-agent-service/4414352) - Managed service for creating enterprise-grade, multi-agent systems; offers Prompt, Workflow, and Hosted agent types. **Retiring:** [Foundry Agent Service (classic)](https://learn.microsoft.com/en-us/azure/foundry-classic/agents/whats-new) retires on March 31, 2027.
 - [Azure ML Prompt Flow](https://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/overview-what-is-prompt-flow) - Visual designer for prompt orchestration and evaluation supporting Jinja templates. **Retiring:** Prompt flow in Microsoft Foundry and Azure Machine Learning will be retired on April 20, 2027 and is no longer recommended for new development.
 - [GenAIScript](https://github.com/microsoft/genaiscript) - JavaScript framework to orchestrate LLM calls, tools, and data in unified scripts.
 - [LMOps](https://github.com/microsoft/LMOps) - Toolkit for optimizing and evaluating prompt quality across multimodal scenarios.
@@ -23,6 +27,7 @@ Entries removed from the [main list](README.md) because their GitHub repositorie
 ## Developer Tools, MCP & .NET
 
 - [AIShell](https://github.com/PowerShell/AIShell) - Interactive PowerShell shell integrating AI-assisted command workflows.
+- [Azure OpenAI API Simulator](https://github.com/microsoft/aoai-api-simulator/) - Simulates model APIs for testing applications without live inference calls.
 - [GitHub Copilot Chat for VS Code](https://github.com/microsoft/vscode-copilot-chat) - In-editor contextual multi-turn AI assistance.
 
 ## Architecture & Reference Designs
@@ -58,5 +63,10 @@ Entries removed from the [main list](README.md) because their GitHub repositorie
 ## Learning Resources & Workshops
 
 - [AI Developer](https://github.com/microsoft/ai-developer) - Challenges for Learning Azure AI Foundry and Semantic Kernel Fundamentals.
+- [Automated Compliance Agents Hackathon](https://github.com/microsoft/azure-trust-agents) - Hands-on hackathon challenges for multi-agent financial compliance workflows.
 - [Build AI Solutions with Azure AI Foundry](https://github.com/microsoft/aitour-concept-to-creation-ai-studio) - Sample code and materials for building generative-AI solutions with Azure AI Foundry / Azure AI Studio, including prompt-engineering examples and workflows.
 - [Microsoft AI Tour](https://github.com/microsoft/aitour-repo-principal-list) - A session and workshop how to best leverage AI.
+
+## Microsoft Research
+
+- [PIKE-RAG](https://github.com/microsoft/PIKE-RAG) - Specialized Knowledge & Rationale Augmentation Generation.

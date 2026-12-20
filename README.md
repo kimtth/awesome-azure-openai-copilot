@@ -191,6 +191,7 @@ Azure OpenAI is Microsoft's cloud service for deploying OpenAI models, and Micro
 - [Ontology Playground](https://github.com/microsoft/Ontology-Playground) - Static web app for learning, visually designing, and exporting ontologies, including Microsoft Fabric IQ examples.
 - [Python Samples for Azure AI Search](https://github.com/Azure-Samples/azure-search-python-samples) - Python samples used in Azure AI Search Documentation.
 - [Relevance Scoring in Hybrid Search](https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking) - Hybrid search with Reciprocal Rank Fusion (RRF).
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [REST Examples for Azure AI Search](https://github.com/Azure-Samples/azure-search-rest-samples) - REST sample requests for search features.
 - [Sensitivity-label-aware secure RAG with Azure AI Search and Purview](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/build-sensitivity-label%E2%80%91aware-secure-rag-with-azure-ai-search-and-purview/4496598) - Integrates sensitivity labels and protected document access into enterprise retrieval pipelines.
 - [SPANN](https://www.microsoft.com/en-us/research/publication/spann-highly-efficient-billion-scale-approximate-nearest-neighbor-search/) - Memory-disk hybrid ANN index outperforming DiskANN on billion-scale datasets.
